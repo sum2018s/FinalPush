@@ -198,7 +198,7 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-01",
-      "worked": "Today was a slow day in the office but I did manage to talk to Chat a bit more about our idea and they gave me a starter zip so I don't have to start directly from scratch.",
+      "worked": "Today was a slow day in the office but I did manage to talk to Chat a bit more about our idea and they gave me a starter zip so I don't have to start directly from scratch. Although I did have to call it a little earlier today because I had to pick up my siblings from school.",
       "next": "What will happen next is overcome this nodejs problem and continue with our plan of making an app for people to use.",
       "blocker": "Today I was having trouble with nodejs which is an site made for mobile applications.",
       "evidence": ""
@@ -296,6 +296,22 @@
         "worked": "Today I had spoke with ChatGPT regarding our idea and how we can be as original as possible. I had gathered some info from chat and had written on the whiteboard what our app may look like including certain categories that our user may be able to navigate through and master as they complete tasks in intended categories. Also had the idea to have a system that allows you to submit a report about how you completed the task aswell as how you went about it and also having an AI response waiting to congratulate the user and give feedback on what they could improve on.",
         "next": "During the break I am thinking of watching videos of how people have made mobile applications though Visual Studios and study what they may have done differently from making a website or game.",
         "blocker": "Our prior experience with the making of a mobile application will play a role in blocking us but we will watch videos over the break to overcome this wall.",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "Today was a slow day in the office but I did manage to talk to Chat a bit more about our idea and they gave me a starter zip so I don't have to start directly from scratch. Although I did have to call it a little earlier today because I had to pick up my siblings from school.",
+        "next": "What will happen next is overcome this nodejs problem and continue with our plan of making an app for people to use.",
+        "blocker": "Today I was having trouble with nodejs which is an site made for mobile applications.",
         "evidence": "",
         "tasks": [
           {
