@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "DUFF",
+    "slug": "duff-personal-growth",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.duff"
+    },
+    "android": {
+      "package": "com.yourname.duff"
+    }
+  }
+}
