@@ -198,8 +198,8 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-03",
-      "worked": "Today we really tes",
-      "next": "",
+      "worked": "Today we really tested AI abilities and asked it to make our app to our liking. We used websites such as flutter flux and claude to find out ideal DUFF app. We want to ensure that our app is visibly pleasing and also helps the user in their everyday life.",
+      "next": "Next we will mess around with actually publishing the application using node js and expo go.",
       "blocker": "",
       "evidence": ""
     },
@@ -312,6 +312,22 @@
         "worked": "Today was a slow day in the office but I did manage to talk to Chat a bit more about our idea and they gave me a starter zip so I don't have to start directly from scratch. Although I did have to call it a little earlier today because I had to pick up my siblings from school.",
         "next": "What will happen next is overcome this nodejs problem and continue with our plan of making an app for people to use.",
         "blocker": "Today I was having trouble with nodejs which is an site made for mobile applications.",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "Today we really tested AI abilities and asked it to make our app to our liking. We used websites such as flutter flux and claude to find out ideal DUFF app. We want to ensure that our app is visibly pleasing and also helps the user in their everyday life.",
+        "next": "Next we will mess around with actually publishing the application using node js and expo go.",
+        "blocker": "",
         "evidence": "",
         "tasks": [
           {
