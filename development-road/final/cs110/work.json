@@ -198,9 +198,9 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-08",
-      "worked": "Today we worked",
-      "next": "",
-      "blocker": "",
+      "worked": "Today we worked more on publishing the application with 2 different ways such as through a site and also through expo go. It took a while to understand how to work around the terminals of our project but claude helped us figure it out.",
+      "next": "Next we want to work on the visual appeal of the app and expanding the various different daily challenges.",
+      "blocker": "We faced many problems today with the terminal but eventually overcame them after plenty pf trails and errors.",
       "evidence": ""
     },
     "requirements": [
@@ -328,6 +328,22 @@
         "worked": "Today we really tested AI abilities and asked it to make our app to our liking. We used websites such as flutter flux and claude to find out ideal DUFF app. We want to ensure that our app is visibly pleasing and also helps the user in their everyday life.",
         "next": "Next we will mess around with actually publishing the application using node js and expo go.",
         "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "Today we worked more on publishing the application with 2 different ways such as through a site and also through expo go. It took a while to understand how to work around the terminals of our project but claude helped us figure it out.",
+        "next": "Next we want to work on the visual appeal of the app and expanding the various different daily challenges.",
+        "blocker": "We faced many problems today with the terminal but eventually overcame them after plenty pf trails and errors.",
         "evidence": "",
         "tasks": [
           {
