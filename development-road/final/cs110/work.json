@@ -197,9 +197,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-03",
-      "worked": "Today we really tested AI abilities and asked it to make our app to our liking. We used websites such as flutter flux and claude to find out ideal DUFF app. We want to ensure that our app is visibly pleasing and also helps the user in their everyday life.",
-      "next": "Next we will mess around with actually publishing the application using node js and expo go.",
+      "meeting": "CS110-2026-12-08",
+      "worked": "Today we worked",
+      "next": "",
       "blocker": "",
       "evidence": ""
     },
