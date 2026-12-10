@@ -199,8 +199,8 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-10",
       "worked": "We finally were able to publish our application to the public. We first uploaded out folder into netlify and created our application. People will be able to access our app via link and then add to their phones home screen if wanted.",
-      "next": "",
-      "blocker": "",
+      "next": "Next we will work on our official summary's for app met the requirements of our needed points.",
+      "blocker": "Something we are still a little stumped on is our official logo and how we will distribute this app.",
       "evidence": ""
     },
     "requirements": [
@@ -344,6 +344,22 @@
         "worked": "Today we worked more on publishing the application with 2 different ways such as through a site and also through expo go. It took a while to understand how to work around the terminals of our project but claude helped us figure it out.",
         "next": "Next we want to work on the visual appeal of the app and expanding the various different daily challenges.",
         "blocker": "We faced many problems today with the terminal but eventually overcame them after plenty pf trails and errors.",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "We finally were able to publish our application to the public. We first uploaded out folder into netlify and created our application. People will be able to access our app via link and then add to their phones home screen if wanted.",
+        "next": "Next we will work on our official summary's for app met the requirements of our needed points.",
+        "blocker": "Something we are still a little stumped on is our official logo and how we will distribute this app.",
         "evidence": "",
         "tasks": [
           {
