@@ -198,7 +198,7 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-10",
-      "worked": "We finally were able to publish our application to the public. We first",
+      "worked": "We finally were able to publish our application to the public. We first uploaded out folder into netlify and created our application. People will be able to access our app via link and then add to their phones home screen if wanted.",
       "next": "",
       "blocker": "",
       "evidence": ""
