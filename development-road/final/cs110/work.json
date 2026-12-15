@@ -202,6 +202,12 @@
         "test": "",
         "link": "",
         "done": false
+      },
+      "external": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
