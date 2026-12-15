@@ -196,6 +196,12 @@
         "test": "",
         "link": "",
         "done": false
+      },
+      "branch": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
