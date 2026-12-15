@@ -212,8 +212,8 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-15",
-      "worked": "To",
-      "next": "",
+      "worked": "Today was a relatively easy day because David went over a fewer new updates with our project including common issues and also the new and improved logo. We also made our contracts and signed them regarding out previous rewards such as the Wolf coin and Wand.",
+      "next": "Next is to fill out all of our point requirements which should be straight forward.",
       "blocker": "",
       "evidence": ""
     },
@@ -386,6 +386,22 @@
         "worked": "We finally were able to publish our application to the public. We first uploaded out folder into netlify and created our application. People will be able to access our app via link and then add to their phones home screen if wanted.",
         "next": "Next we will work on our official summary's for app met the requirements of our needed points.",
         "blocker": "Something we are still a little stumped on is our official logo and how we will distribute this app.",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "Today was a relatively easy day because David went over a fewer new updates with our project including common issues and also the new and improved logo. We also made our contracts and signed them regarding out previous rewards such as the Wolf coin and Wand.",
+        "next": "Next is to fill out all of our point requirements which should be straight forward.",
+        "blocker": "",
         "evidence": "",
         "tasks": [
           {
