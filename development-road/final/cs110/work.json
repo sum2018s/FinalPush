@@ -248,8 +248,8 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-17",
-      "worked": "Just finishiing things up today making sure everything is",
-      "next": "",
+      "worked": "Just finishing things up today making sure everything is done. Really simple for the last day of working on this project.",
+      "next": "Submit our project.",
       "blocker": "",
       "evidence": ""
     },
@@ -437,6 +437,22 @@
         "revision": 1,
         "worked": "Today was a relatively easy day because David went over a fewer new updates with our project including common issues and also the new and improved logo. We also made our contracts and signed them regarding out previous rewards such as the Wolf coin and Wand.",
         "next": "Next is to fill out all of our point requirements which should be straight forward.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "Just finishing things up today making sure everything is done. Really simple for the last day of working on this project.",
+        "next": "Submit our project.",
         "blocker": "",
         "evidence": "",
         "tasks": [
