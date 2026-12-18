@@ -206,8 +206,20 @@
       "external": {
         "result": "The testers found problems with the progression bar. I fixed it and a retest showed the bar moving as they completed a task..",
         "test": "Complete the first challenge, then open Progress → bar moves → before fix: stayed at 0%; after fix: 3% and \"1 started\"\nComplete three challenges in a row → bar rises each time → before fix: 0%, 0%, 6%; after fix: 3%, 9%, 15%\nStart of the app → bar at 0% → 0%\nEvery step cleared → bar exactly 100% → 100%",
-        "link": "",
-        "done": false
+        "link": "docs/playtest-log.md (anonymised log, consent record, retest); tests/run.js (\"PLAYTEST\" tests); src/engine.js started() and progressPct(); src/views.js; commit [your commit hash]",
+        "done": true
+      },
+      "research": {
+        "result": "when should the app promote someone to the next level? Promoting too early gives people challenges that are too hard, while promoting too late feels slow.\nI compared four rules: the app's current one (enough steps cleared AND the last 5 completions average at least \"Okay\"), steps only, the latest rating only, and the last 3 average.",
+        "test": "Within 10 completions, share of NOT-ready people.",
+        "link": "tools/progression-study.js; docs/progression-investigation.md; src/engine.js (levelStatus, GATE, experiment.ready); tests/run.js; commit [your commit hash]",
+        "done": true
+      },
+      "tests": {
+        "result": "They cover escaping, validating saved data, settings, friend data and invite codes, streaks and rest days, the level-up rule, the daily cap and own challenges.",
+        "test": "Unmodified code → all tests pass → 38/39 pass; the failing one is a real defect\nMood 5 allowed in saved data (planted) → boundary test fails → \"mood values 0 and 4 are kept; -1 and 5 are dropped\" FAILED\nNote limit raised to 5000 (planted) → fails → \"500 kept, 501 cut\" FAILED\nDaily limit accepts 4 (planted) → fails → \"1 and 3 accepted, 0 and 4 refused\" FAILED\nStreak never resets (planted) → fails → \"2 days ago resets\" FAILED\nInvite code length check loosened (planted) → fails → \"7 refused, 8 accepted, 9 refused\" FAILED\n\"<\" no longer escaped (planted) → fails → \"esc() escapes markup characters\" FAILED\nLevel unlock window cut from 5 to 1 (planted) → fails → \"4th good completion does NOT unlock, the 5th does\" FAILED\nFriend name no longer cut to 40 (planted) → fails → \"40 kept, 41 cut\" FAILED\nReal defect: every field the app sends to a friend profile must be allowed by firestore-rules.txt → no extra fields → FAILED: the app sends \"restDate\", which the rules refuse\nSame suite with the rules fix applied → 39/39 pass",
+        "link": "tests/run.js, tests/demo-defect.js, firestore-rules.fixed.txt; commit [your commit hash]",
+        "done": true
       }
     },
     "dailyDraft": {
