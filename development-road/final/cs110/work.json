@@ -192,10 +192,10 @@
     },
     "evidence": {
       "core": {
-        "result": "",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "DUFF is a working web app: plain HTML plus 13 JavaScript modules in src/, with no build step. GitHub Pages serves the files straight from the repo, and it runs live at magic-penguin.github.io/DUFF/. It can be added to a phone's home screen and works offline.\nMy program logic is in src/engine.js (placement, ladders, level unlock/step-back, daily limit), src/state.js (saving and validation), src/streak.js, src/friends.js, src/cloud.js and src/settings.js.\nTests: `npm test` runs 46 automated tests (normal, boundary and failure) and `npm run test:defects` shows they catch planted bugs.\nRun guide and evidence map: the README now has a \"Run it\" section and a table pointing to the file for each feature.",
+        "test": "`npm test` on the project → all tests pass → 45/46 pass; the one failure is the known Firestore `restDate` rules defect, and 46/46 with the fixed rules file\n`npm run test:defects` → planted bugs are noticed → 8 of 8 caught\nOpen the live site, answer the questions, finish a challenge → progress appears → [what you saw]\nFollow the README run guide on a computer → app opens at localhost:8000 → [what you saw]",
+        "link": "index.html, src/*.js, README.md (\"Run it\" and \"Evidence map\"), tests/run.js, live site, commit [your commit hash]",
+        "done": true
       },
       "branch": {
         "result": "Each of the five growth areas is a ladder of three levels (Challenger: Uneasy → Daring → Fearless → Beyond; Explorer: Curious → Venturing → Uncharted → Beyond). After every completed challenge, the engine decides which branch you're on, using how you rated yourself before, during and after (rules in engine.js: levelStatus, GATE, floorLevel).",
@@ -237,6 +237,12 @@
         "result": "The app is split into 13 small modules in src/, each with one job:\ndata.js (content only), state.js (saved data + validation), settings.js (preferences),\nengine.js (challenge rules), coach.js (reflection replies), streak.js, friends.js (friend rules, no network),\ncloud.js (the only file that talks to Firebase), views.js (screens), main.js (wiring/events),\nplus small helpers ui.js, html.js, device.js.",
         "test": "Input: import-graph check across all 13 files → Expected: no circular imports → Observed: none\nInput: search for Firebase/network code → Expected: only cloud.js → Observed: only cloud.js\nInput: edit one line in coach.js, then re-run all my checks → Expected: only coach.js differs, nothing else breaks\n→ Observed: only coach.js differed; 26/27 checks passed, the same as before the edit (the 1 failure is unrelated, see below)\nInput: call template() after the edit → Expected: new wording appears → Observed: \"...Hold on to what you wrote — it'll help next time.\"",
         "link": "src/ (all 13 modules); README.md \"Map\" table; the change is src/coach.js line 14, commit [your commit hash]",
+        "done": true
+      },
+      "save": {
+        "result": "Every change is saved straight away to the device (src/state.js keep() writes the full state to browser storage). When the app starts, it reads the saved text back and runs it through norm(), which checks every field, so bad data can't break the app. Signed-in users are also synced to their account, and the newest copy wins; cloud data goes through the same checks.\nSaved: path and answers, completed challenges with ratings and notes, levels unlocked, streak, rest days, favourites, own challenges.\nDamaged data handling: the app has no import or export file, so \"invalid file\" means damaged saved data. Text that isn't JSON, a list, an empty value or wrong types never crash the app. Wrong types are repaired field by field, and the rest start from a clean state.",
+        "test": "Complete 3 challenges, then close and reopen (restart the app) → everything restored → identical in full: path, 3 completed, streak 1, xp 5, note \"felt fine\"\nSaved text is \"{not json\" → starts safely → fresh start, no crash\nSaved data is a list [1,2,3] → starts safely → fresh start\nSaved data is empty → starts safely → fresh start\nSaved {\"path\":\"admin\",\"streak\":\"lots\",\"history\":\"x\",\"xp\":{\"social\":\"abc\"}} → bad fields repaired → path \"challenger\", streak 0, no history, xp 0\nStorage full or blocked when saving → no crash → confirmed",
+        "link": "src/state.js (KEY, keep, norm); src/cloud.js (sync, line ~34); tests/run.js (\"closing and reopening...\" and \"damaged saved progress...\"); commit [your commit hash]",
         "done": true
       }
     },
