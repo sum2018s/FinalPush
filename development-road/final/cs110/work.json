@@ -204,8 +204,8 @@
         "done": false
       },
       "external": {
-        "result": "Progession bar after the",
-        "test": "",
+        "result": "The testers found problems with the progression bar. I fixed it and a retest showed the bar moving as they completed a task..",
+        "test": "Complete the first challenge, then open Progress → bar moves → before fix: stayed at 0%; after fix: 3% and \"1 started\"\nComplete three challenges in a row → bar rises each time → before fix: 0%, 0%, 6%; after fix: 3%, 9%, 15%\nStart of the app → bar at 0% → 0%\nEvery step cleared → bar exactly 100% → 100%",
         "link": "",
         "done": false
       }
